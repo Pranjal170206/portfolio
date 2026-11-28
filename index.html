@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pranjal Chaudhary Portfolio</title>
+    <meta
+      name="description"
+      content="Pranjal Chaudhary, Computer Engineering student and web developer."
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="progress" id="progress"></div>
+
+    <nav class="nav">
+      <div class="container nav-inner">
+        <a href="#home" class="logo">&lt;Pranjal /&gt;</a>
+        <button
+          class="menu-btn"
+          id="menuBtn"
+          aria-expanded="false"
+          aria-controls="menu"
+        >
+          Menu
+        </button>
+        <ul class="menu" id="menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#journey">Journey</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <header class="hero" id="home">
+      <div class="glow glow-a"></div>
+      <div class="glow glow-b"></div>
+      <div class="container hero-grid">
+        <div>
+          <p class="hello">Hi, my name is</p>
+          <h1>Pranjal <span class="gradient">Chaudhary</span></h1>
+          <p class="role">
+            I'm a <span id="typed">Web Developer</span
+            ><span class="cursor" aria-hidden="true"></span>
+          </p>
+          <p class="lead">
+            Computer Engineering student building full-stack web applications
+            with the MERN stack. I'm looking for a Full Stack Developer
+            opportunity.
+          </p>
+          <div class="actions">
+            <a href="#projects" class="btn primary">View my work</a>
+            <a href="#contact" class="btn">Contact me</a>
+          </div>
+          <div class="socials">
+            <a
+              href="https://github.com/Pranjal170206"
+              target="_blank"
+              rel="noopener"
+              >GitHub ↗</a
+            >
+            <a
+              href="https://www.linkedin.com/in/pranjal-chaudhary-078b26288/"
+              target="_blank"
+              rel="noopener"
+              >LinkedIn ↗</a
+            >
+          </div>
+        </div>
+        <div class="window tilt" id="codeWindow">
+          <div class="window-bar">
+            <i></i><i></i><i></i><span>developer.js</span>
+          </div>
+          <pre><code><span class="k">const</span> developer = {
+  name: <span class="s">"Pranjal Chaudhary"</span>,
+  role: <span class="s">"Web Developer"</span>,
+  backend: [<span class="s">"Node.js"</span>, <span class="s">"Express.js"</span>],
+  database: <span class="s">"MongoDB"</span>,
+  exploring: <span class="s">"React.js"</span>,
+  cgpa: <span class="n">8.13</span>,
+  <span class="f">build</span>() {
+    <span class="k">return</span> <span class="s">"Useful web apps"</span>;
+  }
+};</code></pre>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="about">
+        <div class="container">
+          <h2 class="title">About me</h2>
+          <div class="about-grid reveal">
+            <p>
+              I'm a Computer Engineering student with hands-on experience in
+              MERN stack development and building full-stack web applications. I
+              have a strong foundation in DSA, DBMS, OOP, Operating Systems and
+              Computer Networks, and I want to apply my problem-solving and
+              software development skills as a Full Stack Developer.
+            </p>
+            <div class="stats">
+              <div class="stat">
+                <strong>8.13</strong><span>Current CGPA</span>
+              </div>
+              <div class="stat">
+                <strong>2</strong><span>Featured projects</span>
+              </div>
+              <div class="stat">
+                <strong>2027</strong><span>Graduation year</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="container">
+          <h2 class="title">Technical skills</h2>
+          <div class="grid three">
+            <article class="card reveal">
+              <h3>Languages</h3>
+              <ul class="tags">
+                <li>C</li>
+                <li>Java</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+              </ul>
+            </article>
+            <article class="card reveal">
+              <h3>Frontend</h3>
+              <ul class="tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+            </article>
+            <article class="card reveal">
+              <h3>Backend &amp; database</h3>
+              <ul class="tags">
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>REST APIs</li>
+                <li>MongoDB</li>
+              </ul>
+            </article>
+            <article class="card reveal">
+              <h3>Developer tools</h3>
+              <ul class="tags">
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>VS Code</li>
+                <li>Hoppscotch</li>
+              </ul>
+            </article>
+            <article class="card reveal">
+              <h3>Core CS</h3>
+              <ul class="tags">
+                <li>DSA</li>
+                <li>DBMS</li>
+                <li>OOP</li>
+                <li>Operating Systems</li>
+                <li>Computer Networks</li>
+              </ul>
+            </article>
+            <article class="card reveal">
+              <h3>Currently exploring</h3>
+              <ul class="tags">
+                <li>React.js</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="container">
+          <h2 class="title">Projects</h2>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button class="filter active" data-filter="all" aria-pressed="true">
+              All
+            </button>
+            <button class="filter" data-filter="web" aria-pressed="false">
+              Web
+            </button>
+            <button class="filter" data-filter="iot" aria-pressed="false">
+              IoT
+            </button>
+          </div>
+          <div class="grid two">
+            <article class="card project reveal" data-type="web">
+              <div class="preview"><code>GET /listings</code></div>
+              <h3>Wanderlust – Rental Marketplace</h3>
+              <ul class="points">
+                <li>
+                  Full-stack rental marketplace where users can list, discover
+                  and manage vacation rentals.
+                </li>
+                <li>
+                  Secure user authentication and authorization for property
+                  management and reviews.
+                </li>
+                <li>
+                  RESTful APIs built with Node.js and Express for CRUD
+                  operations on MongoDB.
+                </li>
+              </ul>
+              <ul class="tags">
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MongoDB</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="actions">
+                <a
+                  class="btn primary"
+                  href="https://wanderlust-e325.onrender.com/listings"
+                  target="_blank"
+                  rel="noopener"
+                  >Live demo</a
+                >
+                <a
+                  class="btn"
+                  href="https://github.com/Pranjal170206/wanderlust"
+                  target="_blank"
+                  rel="noopener"
+                  >Source code</a
+                >
+              </div>
+            </article>
+            <article class="card project reveal" data-type="iot web">
+              <div class="preview alt"><code>ESP32 → Dashboard</code></div>
+              <h3>Smart Power Tracker – IoT Energy Monitoring</h3>
+              <ul class="points">
+                <li>
+                  Group SSIP/DE project: an IoT system using ESP32 to monitor
+                  electricity consumption in real time.
+                </li>
+                <li>
+                  Designed and developed the web dashboard that displays power
+                  usage data for real-time monitoring.
+                </li>
+              </ul>
+              <ul class="tags">
+                <li>ESP32</li>
+                <li>IoT</li>
+                <li>Web Dashboard</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="journey">
+        <div class="container">
+          <h2 class="title">Training and education</h2>
+          <ol class="timeline">
+            <li class="reveal">
+              <span class="date">August 2026</span>
+              <h3>Android App using Kotlin &amp; Python Automation</h3>
+              <p class="org">
+                Internship &amp; skill-based training · Spoken Tutorial Project,
+                IIT Bombay (EduPyramids, SINE)
+              </p>
+              <p>
+                Built a Kotlin Android app using XML/ConstraintLayout, Volley,
+                Picasso and RecyclerView, with REST/JSON API integration for
+                dynamic result display and video playback.
+              </p>
+              <p>
+                Practiced Python automation scripts for file management,
+                backup/compression, encryption/decryption, web scraping and
+                chatbot building.
+              </p>
+            </li>
+            <li class="reveal">
+              <span class="date">2023 – 2027</span>
+              <h3>B.E. in Computer Engineering</h3>
+              <p class="org">Government Engineering College, Palanpur · GTU</p>
+              <p>CGPA: 8.13</p>
+            </li>
+            <li class="reveal">
+              <span class="date">2023</span>
+              <h3>Senior Secondary School (HSC)</h3>
+              <p class="org">
+                Shree Swami Narayana Gurukul Vidhyalaya, Gandhinagar
+              </p>
+              <p>60%</p>
+            </li>
+            <li class="reveal">
+              <span class="date">2021</span>
+              <h3>Secondary School (SSC)</h3>
+              <p class="org">Adarsh High School, Deodar, B.K.</p>
+              <p>89%</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="achievements">
+        <div class="container">
+          <h2 class="title">Certifications and achievements</h2>
+          <div class="grid three">
+            <article class="card reveal">
+              <h3>Full Stack Web Development (Sigma 0.6)</h3>
+              <p>
+                Apna College. Completed intensive MERN training covering
+                MongoDB, Express.js, React.js and Node.js, taught by Shradha
+                Khapra (Ex-Microsoft SDE).
+              </p>
+            </article>
+            <article class="card reveal">
+              <h3>Smart India Hackathon (SIH 2025)</h3>
+              <p>
+                Participated in the SSIP Smart Gujarat Hackathon as a core team
+                member, contributing to innovative problem-solving projects.
+              </p>
+            </article>
+            <article class="card reveal">
+              <h3>GATE 2027 Aspirant</h3>
+              <p>
+                Currently completing core technical modules, including C, Data
+                Structures and Theory of Computation.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="container">
+          <div class="contact-box reveal">
+            <h2>Let's work together</h2>
+            <p>I'm open to Full Stack Developer opportunities.</p>
+            <div class="contact-row">
+              <a href="mailto:pranjalchaudhary9234@gmail.com"
+                >pranjalchaudhary9234@gmail.com</a
+              ><button class="copy" data-copy="pranjalchaudhary9234@gmail.com">
+                Copy email
+              </button>
+            </div>
+            <div class="contact-row">
+              <a href="tel:+919998423341">+91 99984 23341</a
+              ><button class="copy" data-copy="+919998423341">
+                Copy phone
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        © <span id="year">2026</span> Pranjal Chaudhary
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
