@@ -215,6 +215,10 @@ h1 {
   transform: translateY(-3px);
   border-color: var(--violet);
 }
+.btn.small {
+  padding: 8px 16px;
+  font-size: 0.85rem;
+}
 .btn.primary {
   background: var(--grad);
   border-color: transparent;
